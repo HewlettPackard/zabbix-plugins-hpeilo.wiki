@@ -1,4 +1,4 @@
-# <script type="text/javascript">(
+<script type="text/javascript">(
 var caution=false
 function setCookie(name,value,expires,path,domain,secure) 
 {
@@ -62,8 +62,8 @@ else
 {
  visits=parseInt(visits)+1;
 }  
-setCookie("counter", visits, now))
-document.write("您是到访的第" + visits + "位用户！")
+setCookie("counter", visits, now)
+document.write("您是到访的第" + visits + "位用户！"))
 </script>
 
 The <b>Zabbix plug-in for iLO agentless management</b> aims to manage HPE ProLiant servers within the data center by an automated manner. With the help of the plug-in, the administrator does not need to configure the zabbix configuration file manually for all servers. If the data center has thousands of HPE ProLiant servers (even more), the plug-in greatly saves the effort of configuring the servers' information manually. The plug-in provides the high-level health status for being managed servers. The administrator can easily identify the failed server within the data center.
